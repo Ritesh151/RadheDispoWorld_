@@ -1,0 +1,147 @@
+.footer-root {
+  background: linear-gradient(180deg, #f7efe9 0%, #fdfaf8 100%);
+  color: #6b3a2a;
+  font-family: system-ui, sans-serif;
+  position: relative;
+}
+
+/* WAVE */
+.footer-wave svg {
+  display: block;
+  width: 100%;
+  height: 90px;
+}
+
+/* CONTAINER */
+.footer-container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 3rem 1.5rem 2rem;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2.5rem;
+}
+
+/* COLUMNS */
+.footer-col h4 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #b3583f;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-col a {
+  text-decoration: none;
+  color: #6b3a2a;
+  font-size: 0.95rem;
+  transition: color 0.25s ease;
+}
+
+.footer-col a:hover {
+  color: #b3583f;
+}
+
+/* BRAND */
+.brand {
+  grid-column: span 1;
+}
+
+.footer-logo {
+  width: 150px;
+  cursor: pointer;
+}
+
+.footer-logo img {
+  width: 100%;
+}
+
+.brand-text {
+  font-size: 0.95rem;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+/* SOCIAL */
+.social-list .whatsapp {
+  color: #1ebe5d;
+  font-weight: 600;
+}
+
+/* MAP */
+.map-box {
+  width: 100%;
+  height: 180px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.map-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid rgba(179, 88, 63, 0.15);
+  font-size: 0.9rem;
+}
+
+.footer-bottom a {
+  color: #b3583f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .map {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .brand {
+    grid-column: span 2;
+    text-align: center;
+  }
+
+  .footer-logo {
+    margin: auto;
+  }
+
+  .map {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .map {
+    grid-column: span 1;
+  }
+}

@@ -1,0 +1,173 @@
+/* Timeline Modern Styles */
+.timeline-modern {
+  position: relative;
+  padding: 40px 0;
+}
+
+/* Timeline line animation */
+.timeline-line-modern::before {
+  animation: lineGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes lineGlow {
+  from {
+    opacity: 0.7;
+    box-shadow: 0 0 5px rgba(179, 88, 63, 0.3);
+  }
+  to {
+    opacity: 1;
+    box-shadow: 0 0 15px rgba(179, 88, 63, 0.5);
+  }
+}
+
+/* Timeline dot animation */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(179, 88, 63, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(179, 88, 63, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(179, 88, 63, 0);
+  }
+}
+
+.timeline-block-modern.active .timeline-dot {
+  animation: pulse 2s infinite;
+}
+
+/* Timeline content animations */
+.timeline-content {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.timeline-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, #b3583f, #8a4a36);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.timeline-block-modern.active .timeline-content::before {
+  opacity: 1;
+}
+
+.timeline-block-modern.active .timeline-content {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(179, 88, 63, 0.15);
+}
+
+/* Year highlight animation */
+.timeline-year {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+.timeline-block-modern.active .timeline-year {
+  transform: translateX(5px);
+}
+
+.timeline-year::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #b3583f;
+  transition: width 0.5s ease;
+}
+
+.timeline-block-modern.active .timeline-year::after {
+  width: 40px;
+}
+
+.timeline-block-modern:nth-child(odd) .timeline-year::after {
+  left: auto;
+  right: 0;
+}
+
+/* Timeline entry animation */
+.timeline-block-modern {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.timeline-block-modern:nth-child(1) { animation-delay: 0.1s; }
+.timeline-block-modern:nth-child(2) { animation-delay: 0.2s; }
+.timeline-block-modern:nth-child(3) { animation-delay: 0.3s; }
+.timeline-block-modern:nth-child(4) { animation-delay: 0.4s; }
+.timeline-block-modern:nth-child(5) { animation-delay: 0.5s; }
+.timeline-block-modern:nth-child(6) { animation-delay: 0.6s; }
+.timeline-block-modern:nth-child(7) { animation-delay: 0.7s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 0.7;
+    transform: translateY(0);
+  }
+}
+
+.timeline-block-modern.active {
+  animation: none;
+  opacity: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .timeline-line-modern::before {
+    animation: none;
+  }
+  
+  .timeline-block-modern {
+    animation: fadeInLeft 0.6s ease-out forwards;
+  }
+  
+  @keyframes fadeInLeft {
+    to {
+      opacity: 0.7;
+      transform: translateX(0);
+    }
+  }
+  
+  .timeline-year::after {
+    height: 1px;
+  }
+  
+  .timeline-block-modern.active .timeline-year::after {
+    width: 30px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .timeline-line-modern::before {
+    background: #ccc !important;
+    box-shadow: none !important;
+  }
+  
+  .timeline-dot {
+    background: #ccc !important;
+    border-color: #999 !important;
+  }
+  
+  .timeline-content {
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+  }
+  
+  .timeline-block-modern.active .timeline-content {
+    border-color: #b3583f !important;
+  }
+}

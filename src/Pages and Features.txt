@@ -1,0 +1,205 @@
+🔹 Navbar (Top Navigation)
+Add these items:
+Logo (Paper Cup / Eco branding)
+Home
+Products
+Gallery
+About Us
+Contact Us
+“Get Quote” / “Bulk Order” (CTA button)
+Professional Features
+Sticky Navbar (scroll pe chipka rahe)
+Dropdown under Products
+WhatsApp icon (floating ya navbar me)
+Mobile-friendly hamburger menu
+
+🔻 Footer (Bottom Section)
+Add these sections:
+Short company intro (2–3 lines)
+Quick Links (Home, Products, About, Contact)
+Product Links (Hot Cups, Cold Cups, Custom Cups)
+Contact Info (Address, Phone, Email)
+Social Media Icons
+Copyright text
+Unique Features
+Google Map embed
+“Eco Friendly Certified” icons
+Newsletter subscribe (optional)
+
+
+
+--> 🏠 HOME PAGE (Most Important Page)
+1️⃣ Hero Section (Top Banner)
+Big headline
+👉 “Premium Eco-Friendly Paper Cups for Every Business”
+Subheading (food safe, recyclable, bulk supply)
+
+CTA buttons:
+“View Products”
+“Request a Quote”
+Unique Features
+Background video of paper cup manufacturing
+Animated numbers (10+ years, 1M+ cups/day)
+
+2️⃣ Why Choose Us
+Cards format:
+100% Food Grade Paper
+Eco-Friendly & Recyclable
+Custom Printing Available
+Bulk & Wholesale Supply
+Competitive Pricing
+Professional Touch
+SVG icons
+Hover animations
+
+3️⃣ Product Highlights
+Show top 4 products with:
+Image
+Size range
+Usage (Tea / Coffee / Cold Drink)
+“View Details” button
+
+4️⃣ Industries We Serve
+Cafes & Coffee Shops
+Restaurants
+Events & Catering
+Offices & Corporate
+Street Vendors
+
+5️⃣ Call to Action
+“Looking for bulk paper cups? Get instant quotation today.”
+Button → Contact Page
+
+
+
+--> 📦 PRODUCT PAGE
+Create sections or tabs:
+1️⃣ Hot Paper Cups
+Sizes: 60ml, 90ml, 120ml, 210ml
+GSM details
+Heat resistance
+Lid compatibility
+
+2️⃣ Cold Paper Cups
+Thick coating
+Leak-proof
+Ideal for juice / soft drinks
+
+3️⃣ Ripple / Double Wall Cups
+Extra insulation
+Premium look
+
+4️⃣ Custom Printed Cups
+Brand logo printing
+MOQ details
+Color options
+Unique Features
+Download product catalog (PDF)
+Compare sizes table
+“Request Sample” button
+
+
+
+---> ℹ️ ABOUT US PAGE
+1️⃣ Company Introduction
+Year of establishment
+Vision & mission
+Market served (local / national)
+
+2️⃣ Manufacturing Strength
+Machines used
+Daily production capacity
+Quality checks
+3️⃣ Our Values   
+Sustainability
+Quality
+Customer satisfaction
+
+4️⃣ Certifications (If any)
+Food safety
+Eco certifications
+Professional Feature
+Timeline animation (Company journey)
+
+
+---> 📞 CONTACT US PAGE
+Contact Form:
+Name
+Email
+Phone
+Quantity Requirement
+Message
+
+Contact Details:
+Address
+Phone
+Email
+Google Map
+Unique Features
+WhatsApp direct chat
+Auto email confirmation
+“Get Quote in 24 Hours” badge
+
+
+
+---> 🖼️ GALLERY PAGE
+Gallery Categories:
+Manufacturing Unit
+Machines
+Finished Products
+Packaging & Dispatch
+Professional Touch
+Masonry grid layout
+Image zoom / lightbox
+Filter buttons (All / Factory / Products)
+
+
+------------- Features ------------- 
+1️⃣ Live Price Inquiry (Quantity Based)
+🎯 Goal
+
+User quantity select kare → estimated price auto calculate ho → inquiry form ke saath submit ho.
+
+🔹 UI Structure (Frontend)
+
+Fields:
+Cup Type (Hot / Cold / Ripple)
+Size (e.g. 120ml, 210ml)
+Quantity (input)
+Auto Price (read-only)
+Submit Inquiry
+
+
+2️⃣ SEO Optimized Pages (MOST IMPORTANT)
+🎯 Goal
+Google me rank karna
+
+
+🧠 Smart / Interactive (Client-Side Only)
+Quantity-based live price calculator
+Plastic-saved counter (client-side calculation)
+Dark / light mode toggle
+React Helmet for meta tags
+Clean URL routing
+🧠 Core Business (NON-NEGOTIABLE)
+Quantity-based live price calculator
+Usage-based cup recommender
+Product comparison table (sizes, GSM, use-case)
+MOQ-aware product display
+Request sample CTA (frontend form)
+Bulk quotation inquiry form (client-side validation)
+🎨 UI / UX (Professional Look)
+Sticky navbar with primary CTA
+Responsive mobile-first layout
+Image zoom + lightbox gallery
+Animated counters (capacity, clients, years)
+Scroll-based section animations
+Dark / light mode toggle
+🚀 Performance (User Experience)
+Lazy-loaded WebP images
+Code splitting with React.lazy()
+Optimized SVG icons
+🔍 SEO & Trust (Visibility)
+SEO meta tags via React Helmet
+Static JSON-LD schema (Product + FAQ)
+Testimonials slider (static verified data)
